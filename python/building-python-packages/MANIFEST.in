@@ -1,0 +1,24 @@
+# Documentation
+include README.md
+include LICENSE
+include BUILD_STEPS.md
+
+# Configuration
+include pytest.ini
+include requirements.txt
+include requirements-dev.txt
+
+# Examples
+recursive-include examples *.py
+
+# Tests
+recursive-include tests *.py
+
+# Exclude development files
+global-exclude *.py[cod]
+global-exclude __pycache__
+global-exclude *.so
+global-exclude .DS_Store
+global-exclude .env
+global-exclude .venv
+global-exclude *.egg-info
