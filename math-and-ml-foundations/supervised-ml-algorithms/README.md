@@ -1,29 +1,35 @@
-# Supervised_ML_algorithme
+# Supervised ML Algorithms
+
+Five focused notebooks breaking down core regression, classification, and regularization algorithms with practical implementations.
+
+![Jupyter](https://img.shields.io/badge/Jupyter-5_Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=fff)
+![Scikit-learn](https://img.shields.io/badge/Supervised-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)
 
 ![](https://cdn.botpenguin.com/assets/website/Supervised_Learning_2ae4dbc912.png)
-### This collection of Kaggle notebooks is designed to offer a clear understanding of several key machine learning algorithms. Each notebook is dedicated to exploring a specific algorithm, breaking down its concepts, and providing practical insights into its application.
 
-## 1. Linear Regression: Understanding the Process
-Dive into the basics of linear regression and explore how this simple yet powerful algorithm can be used for predicting continuous outcomes.
+---
 
-[View Notebook](https://www.kaggle.com/code/hassaneskikri/linear-regression-understanding-the-process)
+## Overview
 
-## 2. Multiple Linear Regression: Understanding the Process
-Expand your knowledge by exploring how multiple input features can be used to predict a continuous outcome, enhancing the predictive power of linear regression.
+A concise collection of notebooks illustrating how foundational supervised learning algorithms work under the hood, accompanied by links to the original Kaggle notebooks.
 
-[View Notebook](https://www.kaggle.com/code/hassaneskikri/multiple-linear-reg-understanding-the-process)
+## Key Contents
 
-## 3. Polynomial Regression in Machine Learning
-Discover the versatility of polynomial regression for modeling non-linear relationships between the input features and the outcome.
+| Notebook | Topic | Kaggle Link |
+| :--- | :--- | :--- |
+| `linear-regression-how-it-really-works.ipynb` | Simple linear regression intuition and workflow | [Kaggle](https://www.kaggle.com/code/hassaneskikri/linear-regression-understanding-the-process) |
+| `multiple-linear-reg-understanding-the-process.ipynb` | Multiple linear regression with several predictors | [Kaggle](https://www.kaggle.com/code/hassaneskikri/multiple-linear-reg-understanding-the-process) |
+| `polynomial-regression-in-machine-learning.ipynb` | Modeling non-linear relationships with polynomial terms | [Kaggle](https://www.kaggle.com/code/hassaneskikri/polynomial-regression-in-machine-learning) |
+| `logistic-regression-in-machine-learning.ipynb` | Binary classification with logistic regression | [Kaggle](https://www.kaggle.com/code/hassaneskikri/logistic-regression-in-machine-learning) |
+| `regularization-in-machine-learning.ipynb` | Preventing overfitting with regularization | [Kaggle](https://www.kaggle.com/code/hassaneskikri/regularization-in-machine-learning) |
 
-[View Notebook](https://www.kaggle.com/code/hassaneskikri/polynomial-regression-in-machine-learning)
+## How to Run
 
-## 4. Logistic Regression in Machine Learning
-Learn about logistic regression, a fundamental classification algorithm used to predict binary outcomes based on input features.
+```bash
+pip install jupyter numpy pandas scikit-learn matplotlib seaborn
+jupyter notebook
+```
 
-[View Notebook](https://www.kaggle.com/code/hassaneskikri/logistic-regression-in-machine-learning)
+---
 
-## 5. Regularization in Machine Learning
-Explore the concept of regularization techniques to prevent overfitting and improve the generalization of machine learning models.
-
-[View Notebook](https://www.kaggle.com/code/hassaneskikri/regularization-in-machine-learning)
+[← Back to AI & Data Science Learning Notes](../../README.md)

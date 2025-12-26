@@ -1,45 +1,80 @@
 # AI & Data Science Learning Notes
 
-![Guides](https://img.shields.io/badge/Guides-8-blue?style=flat-square) ![Python](https://img.shields.io/badge/Python-Core_to_Packaging-3776AB?style=flat-square) ![Statistics](https://img.shields.io/badge/Statistics-Probability-2E86AB?style=flat-square) ![ML](https://img.shields.io/badge/ML-Feature_Eng_&_Models-F7931E?style=flat-square) ![Apps](https://img.shields.io/badge/Apps-Plotly_&_Streamlit-FF4B4B?style=flat-square)
+![Guides](https://img.shields.io/badge/Guides-8-2563EB?style=flat-square)
+![Python](https://img.shields.io/badge/Python-Core_to_Packaging-3776AB?style=flat-square&logo=python&logoColor=fff)
+![Statistics](https://img.shields.io/badge/Statistics-Probability-2E86AB?style=flat-square)
+![ML](https://img.shields.io/badge/ML-Feature_Eng_&_Models-F7931E?style=flat-square&logo=scikitlearn&logoColor=fff)
+![Apps](https://img.shields.io/badge/Apps-Plotly_&_Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=fff)
 
-Structured learning notes and guides covering Python, Statistics, Feature Engineering, Supervised ML, Plotly, and Streamlit.
-
-## Table of Contents
-
-- [Python & Software Packaging](#python-software-packaging)
-- [Math, Statistics & ML Foundations](#math-statistics-ml-foundations)
-- [Interactive Visualization & Web Apps](#interactive-visualization-web-apps)
-
-## Repository Index (8 projects)
-
-### Python & Software Packaging
-
-| Folder | Description | Original Repo |
-|---|---|---|
-| [`python/python-basics-to-advanced`](./python/python-basics-to-advanced) | Comprehensive Python reference from core syntax to advanced concepts | `Master-Every-Concept-about-python-from-Basics-to-Advanced` |
-| [`python/python-for-data-science`](./python/python-for-data-science) | Python libraries and idioms tailored for data science workflows | `Python-For-data-science` |
-| [`python/building-python-packages`](./python/building-python-packages) | Step-by-step guide to structuring, packaging, and distributing Python packages | `How-to-Build-a-Complete-Python-Package-Step-by-Step` |
-
-### Math, Statistics & ML Foundations
-
-| Folder | Description | Original Repo |
-|---|---|---|
-| [`math-and-ml-foundations/statistics-and-probability`](./math-and-ml-foundations/statistics-and-probability) | Descriptive/inferential statistics and probability notes for data science | `Statistics-and-probabilities-for-data-science` |
-| [`math-and-ml-foundations/feature-engineering`](./math-and-ml-foundations/feature-engineering) | Practical techniques for scaling, encoding, imputation, and feature selection | `Feature-Engineering-in-machine-learning` |
-| [`math-and-ml-foundations/supervised-ml-algorithms`](./math-and-ml-foundations/supervised-ml-algorithms) | Theory and implementation notes for core supervised learning algorithms | `Supervised_ML_algorithme` |
-
-### Interactive Visualization & Web Apps
-
-| Folder | Description | Original Repo |
-|---|---|---|
-| [`visualization-and-apps/plotly-guide`](./visualization-and-apps/plotly-guide) | Interactive visualization guide from basic charts to advanced Plotly layouts | `plotly-from-basic-to-advance` |
-| [`visualization-and-apps/streamlit-guide`](./visualization-and-apps/streamlit-guide) | Building data apps and dashboards with Streamlit from beginner to advanced | `Streamlit-from-basic-to-advance` |
-
----
-
-## Author
-
-**Skikri Hassane** — AI & Data Science Engineer
+A structured knowledge base of **8 hands-on learning guides** covering statistics, feature engineering, supervised ML algorithms, Python fundamentals through packaging, Plotly visualization, and Streamlit web apps.
 
 [![GitHub](https://img.shields.io/badge/GitHub-SkikriHassane01-181717?style=flat-square&logo=github)](https://github.com/SkikriHassane01)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hassane_Skikri-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hassane-skikri/)
+
+---
+
+## Math & ML Foundations (`math-and-ml-foundations/`)
+
+| Guide | Summary | Format |
+| :--- | :--- | :--- |
+| [Feature Engineering](math-and-ml-foundations/feature-engineering/) | 13 notebooks covering missing values, encoding, outliers, scaling, PCA, feature selection, importance, and imbalance. | `Jupyter` (13 notebooks) |
+| [Statistics & Probability](math-and-ml-foundations/statistics-and-probability/) | 16 step-by-step notebooks from descriptive stats & distributions to CLT, hypothesis testing, ANOVA, chi-square, and effect size. | `Jupyter` (16 notebooks) |
+| [Supervised ML Algorithms](math-and-ml-foundations/supervised-ml-algorithms/) | 5 notebooks explaining Linear, Multiple, Polynomial, Logistic Regression, and Regularization. | `Jupyter` (5 notebooks) |
+
+## Python (`python/`)
+
+| Guide | Summary | Format |
+| :--- | :--- | :--- |
+| [Building Python Packages](python/building-python-packages/) | Minimal runnable template demonstrating `setup.py`, `MANIFEST.in`, `pytest`, examples, and package layout. | `Python` `Pytest` |
+| [Python Basics to Advanced](python/python-basics-to-advanced/) | 4-part guide paired as both Markdown notes and Jupyter notebooks. | `Markdown` + `Jupyter` |
+| [Python for Data Science](python/python-for-data-science/) | 11 topic folders from syntax and OOP to SQLite, logging, multiprocessing, and multithreading. | `Jupyter` + `Python` |
+
+## Visualization & Apps (`visualization-and-apps/`)
+
+| Guide | Summary | Format |
+| :--- | :--- | :--- |
+| [Plotly Visualization Guide](visualization-and-apps/plotly-guide/) | Comprehensive `learn_plotly.ipynb` notebook with reference notes for Gapminder, Iris, and Stocks datasets. | `Plotly` `Jupyter` |
+| [Streamlit App Guide](visualization-and-apps/streamlit-guide/) | Single-file `app.py` showcasing Streamlit layout, inputs, charts, and ML/data components. | `Streamlit` `Python` |
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/SkikriHassane01/ai-ds-learning-notes.git
+cd ai-ds-learning-notes
+jupyter notebook
+```
+
+To run the Streamlit guide:
+```bash
+cd visualization-and-apps/streamlit-guide
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+---
+
+## Directory Structure
+
+```text
+ai-ds-learning-notes/
+├── math-and-ml-foundations/
+│   ├── feature-engineering/
+│   ├── statistics-and-probability/
+│   └── supervised-ml-algorithms/
+├── python/
+│   ├── building-python-packages/
+│   ├── python-basics-to-advanced/
+│   └── python-for-data-science/
+└── visualization-and-apps/
+    ├── plotly-guide/
+    └── streamlit-guide/
+```
+
+---
+
+<p align="center">
+  Maintained by <a href="https://github.com/SkikriHassane01">Hassane Skikri</a> ·
+  <a href="https://www.linkedin.com/in/hassane-skikri/">LinkedIn</a>
+</p>
